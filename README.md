@@ -30,24 +30,23 @@ $\color{#262626}\text{♰　　𝙥𝙤𝙡𝙞𝙨𝙝 𓂃　　𝙚𝙭𝙩�
 <td align="center">
 <div align ="center">
 
-$\color{#A6A1A1}\text{₊              𓏼               ㅤ۫　 ㅤ۫　 ㅤ۫　 𝗺𝗲𝘁𝗮𝗹𝗵𝗲𝗮𝗱 / 𝙖𝙣𝙖𝙧𝙘𝙝𝙞𝙨𝙩 ໒꒱}$
+<img width="1080" height="634" alt="1000263060" src="https://github.com/user-attachments/assets/1ca0b463-f0c1-40b9-8ae7-e454c205ca07" />
 
-$\color{#565959}\text{◞  ㅤ۫　            𝙩𝙚𝙢𝙥𝙚𝙧𝙖𝙢𝙚𝙣𝙩𝙖𝙡 /  𝗶𝗺𝗽𝘂𝗹𝘀𝗶𝘃𝗲     ㅤ۫　  ⑅}$
-
-$\color{#262626}\text{　   𓏼              ⌓⌓               𝗽𝗲𝗿𝘃𝗲𝗿𝘁𝗲𝗱 / ㅤ۫　 𝙫𝙞𝙡𝙚          ⢷}$
 </td>
 </table>
 
 <table align="center" cellpadding="0" cellspacing="0">
 <tr>
 <td width="50%" align="center" valign="middle">
-<img width="500" height="600" alt="1000263049" src="https://github.com/user-attachments/assets/a801b114-6fe9-4779-80c6-04613f388c0a" />
+<img width="1030" height="1360" alt="1000263061" src="https://github.com/user-attachments/assets/033713a5-9544-46c2-9197-d0a30edd7d3d" />
+
+
 
 
 <td width="50%" align="center" valign="middle">
 
 
-   $\color{#A6A1A1}\text{ ݂݂　　𝗵𝗲𝗮𝘃𝘆 ㅤ۫　  𝗣𝗥𝗘 𝗠𝗨𝗥𝗞𝗢𝗙𝗙  }$　
+   
 
    $\color{#A6A1A1}\text{ 𝗣𝗥𝗘 𝗠𝗨𝗥𝗞𝗢𝗙𝗙  }$　
 
