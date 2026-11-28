@@ -1,3 +1,6 @@
+wip, m'kay?
+
+
 ⠀<table>
  <tr> 
 <td align="center">
@@ -35,4 +38,27 @@ $\color{#262626}\text{　   𓏼              ⌓⌓               𝗽𝗲𝗿�
 </td>
 </table>
 
+<table align="center" cellpadding="0" cellspacing="0">
+<tr>
+<td width="50%" align="center" valign="middle">
+<img width="500" height="600" alt="1000263049" src="https://github.com/user-attachments/assets/a801b114-6fe9-4779-80c6-04613f388c0a" />
+
+
+<td width="50%" align="center" valign="middle">
+
+
+   $\color{#A6A1A1}\text{ ݂݂　　𝗵𝗲𝗮𝘃𝘆 ㅤ۫　  𝗣𝗥𝗘 𝗠𝗨𝗥𝗞𝗢𝗙𝗙  }$　
+
+   $\color{#A6A1A1}\text{ 𝗣𝗥𝗘 𝗠𝗨𝗥𝗞𝗢𝗙𝗙  }$　
+
+$\color{#565959}\text{ 　𝗟𝗲𝗹𝗮𝗻𝗱 𝗖𝗼𝘆𝗹𝗲 𝗸𝗶𝗻 𐦯  }$　
+
+$\color{#262626}\text{ 𝘪 𝘥𝘰 𝘯𝘰𝘵 𝘴𝘩𝘢𝘳𝘦 }$
+
+$\color{#262626}\text{𝘭𝘦𝘭𝘢𝘯𝘥'𝘴 𝘳𝘢𝘤𝘪𝘴𝘵 𝘷𝘪𝘦𝘸𝘴 }$
+
+　
+</td>
+</tr>
+</table>
 
