@@ -1,5 +1,8 @@
 wip, m'kay?
 
+<div align ="center">
+<img src="https://hits.sh/github.com/TREVPHILIPS/hits.svg?username=TREVPHILIPS&label=GOOD+COP&extraCount=3893&style=flat-square&color=C7C7C7&labelColor=303030">
+
 
 ⠀<table>
  <tr> 
