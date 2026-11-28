@@ -49,7 +49,7 @@ $\color{#303030}\text{　𝙥𝙤𝙡𝙞𝙨𝙝　　𓏼　　　𝙚𝙭𝙩
 <td align="center">
 <div align ="center">
 
-<img width="1080" height="634" alt="1000263060" src="https://github.com/user-attachments/assets/1ca0b463-f0c1-40b9-8ae7-e454c205ca07" />
+<img src="https://i.postimg.cc/WbgHrc6J/IMG-20261128-223504.jpg">
 
 </td>
 </table>
